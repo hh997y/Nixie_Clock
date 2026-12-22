@@ -1,6 +1,12 @@
 # nixie_clock
 [V2.1 固件、按键说明和测试方法](Nixie_Clock_Arduino_Code/time/README.md)
 
+## A1 亚克力外壳
+
+[下载 DWG 2004 加工包](enclosure/RevA1/IN14-A1-DWG2004.zip) · [上盖](enclosure/RevA1/DWG2004/TOP.dwg) · [底板](enclosure/RevA1/DWG2004/BASE.dwg) · [尺寸与试套纸样](enclosure/RevA1/IN14-A1.pdf)
+
+两片均用 3 mm 透明浇铸亚克力，外形 204.5 × 60.1 mm，四角 R7。按毫米 1:1 切割，上盖和底板各一片。加工前请核对螺柱、玻璃管和元件净空。侧面开放，不能作为完整的高压防护外壳。
+
 ## 原版说明
 
 by arduino
