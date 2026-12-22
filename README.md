@@ -1,4 +1,8 @@
 # nixie_clock
+[V2.1 固件、按键说明和测试方法](Nixie_Clock_Arduino_Code/time/README.md)
+
+## 原版说明
+
 by arduino
 
 辉光管：IN14
